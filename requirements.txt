@@ -1,0 +1,6 @@
+python-telegram-bot>=20,<22
+requests>=2.31.0
+python-dotenv>=1.0.0
+PyPDF2>=3.0.1
+python-docx>=1.1.0
+rapidfuzz>=3.8.0
